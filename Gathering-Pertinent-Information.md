@@ -53,10 +53,13 @@ SL.NO|components and parts used|Mechanism/working Principle Identified|links
 
 6.What direct solutions are available for the need statements given for you? List all those solutions with images 
    and brief description with proper citation.
+![](https://media5.picsearch.com/is?45rO6J7lx7TDRzM1W6m2uq2gzDADnvBk2HVpTpIzL6I&height=341)
+
 7.	Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant hints and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
 
-8. Calculate cost estimation for the existing solution.
+8. Calculate cost estimation for the existing solution?
+
  :- appoximately Rs 4000
 
 
