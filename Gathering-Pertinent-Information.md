@@ -31,9 +31,9 @@
   2. Arduino Uno (any version)
   3. HCSR04 – Ultrasonic Sensor
   4. IRF540 MOSFET
-  5.1k and 10k Resistor
-  6.Breadboard
-  7.Connecting Wires
+  5. 1k and 10k Resistor
+  6. Breadboard
+  7. Connecting Wires
 
 **construction and working**
  Make some simple arrangement to connect the solenoid valve to the water inlet and power up the circuit using the 12V adapter to the DC jack of Arduino board.
