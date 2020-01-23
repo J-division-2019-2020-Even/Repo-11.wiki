@@ -16,6 +16,7 @@
 	YouTube
 	
 4.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+
 **materials required**
   1. Solenoid Valve
   2. Arduino Uno (any version)
@@ -30,6 +31,16 @@
 Place the Ultrasonic sensor directly below the solenoid valve such that when the glass/tumbler is placed below the solenoid it gets directly opposite to the ultrasonic sensor. This object will be sensed by the ultrasonic sensor and the MOSFET along with the LED will turn ON thus making the solenoid to open and the water flows down.
 Similarly when the glass is removed the ultrasonic sensor tells to the Arduino there is no glass in front of it and thus the Arduino closes the valve 
 
-5.	Make sure that the information you collect are recent enough.
+5.	Information we collected are recent enough.
+
+SL.NO|components and parts used|Mechanism/working Principle Identified|links
+-----|-------------------------|--------------------------------------|-----
+01|Solenoid Valve|Ultrasonic sensors emit short, high-frequency sound pulses at regular intervals. These propagate in the air at the velocity of sound. If they strike an object, then they are reflected back as echo signals to the sensor, which itself computes the distance to the target based on the time-span between emitting the signal and receiving the echo.
+02|Arduino Uno (any version)|
+03|HCSR04 – Ultrasonic Sensor|
+04|IRF540 MOSFET|
+05|1k and 10k Resistor|
+06|Breadboard|
+07|Connecting Wires|
 
 
