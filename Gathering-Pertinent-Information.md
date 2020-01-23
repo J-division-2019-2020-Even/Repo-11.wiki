@@ -1,2 +1,35 @@
-2)What are the existing solutions to the problem![]
-![](https://camo.githubusercontent.com/569e9b735f7bd62021fa0e0ccb6d689ae1cbda4f/68747470733a2f2f6d65646961312e7069637365617263682e636f6d2f69733f6c436f624c596e57576c476b496e5f59466a31355551434635437a59556935615a346b68732d524b786938266865696768743d32353(https://camo.githubusercontent.com/ac2a71b3289b043789c2eced5df657644107c23b/68747470733a2f2f6d65646961322e7069637365617263682e636f6d2f69733f6877704c315668616b645f3279786834326957426848756e576a704935674b5f534d316a67395f35565145266865696768743d323536)
+# •	Gathering Pertinent Information 
+
+
+1.	What kind of information sources are to be searched?
+	Search through internet, YouTube videos,   books, local shops and online sites and collect information about 
+        existing products.
+2.	What are the existing solutions to the problem?
+        
+3.	Have you gone through any DIY projects?
+        −	Refer to below portals/websites or any other such portals. Find at least 15 webpages related to your project.
+	instructables.com
+	mechatronics.com 
+	engineersgarage.com
+	forums.adafruit.com 
+	forum.arduino.cc
+	YouTube
+	
+4.	What all components & sub-components do you feel are needed for your project? List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+**materials required**
+  1. Solenoid Valve
+  2. Arduino Uno (any version)
+  3. HCSR04 – Ultrasonic Sensor
+  4. IRF540 MOSFET
+  5.1k and 10k Resistor
+  6.Breadboard
+  7.Connecting Wires
+
+**construction and working**
+ Make some simple arrangement to connect the solenoid valve to the water inlet and power up the circuit using the 12V adapter to the DC jack of Arduino board.
+Place the Ultrasonic sensor directly below the solenoid valve such that when the glass/tumbler is placed below the solenoid it gets directly opposite to the ultrasonic sensor. This object will be sensed by the ultrasonic sensor and the MOSFET along with the LED will turn ON thus making the solenoid to open and the water flows down.
+Similarly when the glass is removed the ultrasonic sensor tells to the Arduino there is no glass in front of it and thus the Arduino closes the valve 
+
+5.	Make sure that the information you collect are recent enough.
+
+
