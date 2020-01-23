@@ -2,15 +2,21 @@
 
 
 1.	What kind of information sources are to be searched?
+
         Search through internet, YouTube videos, local shops and online sites and collect information about 
         existing products.
 2.	What are the existing solutions to the problem?
         
 3.	Have you gone through any DIY projects?
+
         Refer to below portals/websites or any other such portals. Find at least 15 webpages related to your project.
+
 	instructables.com
+
 	mechatronics.com 
+
 	engineersgarage.com
+
 	forums.adafruit.com 
 	forum.arduino.cc
 	YouTube
