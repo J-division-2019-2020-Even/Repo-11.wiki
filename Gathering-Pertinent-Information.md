@@ -37,7 +37,7 @@ SL.NO|components and parts used|Mechanism/working Principle Identified|links
 -----|-------------------------|--------------------------------------|-----
 01|Solenoid Valve|solenoid valve is an electromechanical controlled valve. The valve features a solenoid, which is an electric coil with a movable ferromagnetic core in its centre. This core is called the plunger. In rest position, the plunger closes off a small orifice. An electric current through the coil creates a magnetic field. The magnetic field exerts a force on the plunger. As a result, the plunger is pulled toward the centre of the coil so that the orifice opens. 
 02|Arduino Uno (any version)|
-03|HCSR04 – Ultrasonic Sensor|Ultrasonic sensors emit short, high-frequency sound pulses at regular intervals. These propagate in the air at the velocity of sound. If they strike an object, then they are reflected back as echo signals to the sensor, which itself computes the distance to the target based on the time-span between emitting the signal and receiving the echo.|
+03|HCSR04 – Ultrasonic Sensor|Ultrasonic sensors emit short, high-frequency sound pulses at regular intervals. These propagate in the air at the velocity of sound. If they strike an object, then they are reflected back as echo signals to the sensor, which itself computes the distance to the target based on the time-span between emitting the signal and receiving the echo.|https://www.microsonic.de/en/support/ultrasonic-technology/principle.htm
 04|IRF540 MOSFET|
 05|1k and 10k Resistor|opposes the flow of current |
 06|Breadboard|designed to work with through-holes electrical components|
