@@ -49,7 +49,7 @@ SL.NO|components and parts used|Mechanism/working Principle Identified|links
 04|1k and 10k Resistor|opposes the flow of current |
 05|Breadboard|designed to work with through-holes electrical components|
 06|Connecting Wires|connects the different components|
-07|Arduino|Converts an logical input into a physical output|https://github.com/B-division-2019-2020-odd/Repo-12/raw/master/Arduino-Mega-board-13.png.jpg
+07|Arduino|Converts an logical input into a physical output|
 
 6.What direct solutions are available for the need statements given for you? List all those solutions with images 
    and brief description with proper citation.
