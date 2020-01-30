@@ -62,4 +62,6 @@ SI.No|Functions
 03|It should have sequence of displaying items.
 
 
-Problem definition version 1.3:-Design a automatic catering_bot machine,which is able to do accurate and hygienic food serving process,it should be portable and user-friendly. Budget to build should not exceed Rs.4000 and it should work for 3 HRS continuously.Machine should sense the bowl when placed and serve in required quantity. 
+Problem definition version 1.3:-Design a automatic catering_bot machine,which is able to do accurate and hygienic food serving process,it should be portable and user-friendly. Budget to build should not exceed Rs.4000 and it should work for 3 HRS continuously.Machine should sense the bowl when placed and serve in required quantity.
+
+![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Function%20tree%20repo%2011.png) 
