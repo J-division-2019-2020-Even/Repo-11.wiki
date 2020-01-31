@@ -73,7 +73,7 @@ SI.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 01|Storage|Fibre Bottles|Steel Containers|Fibre Containers|Glass containers
 02|Accept Input|Digital Code|Voice Recorder|
 03|Sense|Ultrasonic sensor|Infrared Sensor|Proximity Sensor|
-04|Dispenser|Water pump|Trigger valve|Plumbed dispenser|
+04|Dispenser|Water pump|Trigger valve|Plumbed dispenser|Solenoid Valve
 
 
 
