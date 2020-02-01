@@ -75,6 +75,12 @@ SI.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 03|Sense|Ultrasonic sensor|Infrared Sensor|Proximity Sensor|
 04|Dispenser|Water pump|Trigger valve|Plumbed dispenser|Solenoid Valve
 
+# 2.5 Concept Generation
+**2.5.1 Concept 1**
+![](https://mail.google.com/mail/u/0?ui=2&ik=474cea05c5&attid=0.1&permmsgid=msg-f:1657355484677667746&th=17001c0842c1fba2&view=att&disp=safe&realattid=16ffb3b02e09c62111e1)
+
+
+
 
 
 
