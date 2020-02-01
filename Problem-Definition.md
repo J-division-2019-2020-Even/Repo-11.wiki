@@ -78,7 +78,7 @@ SI.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 # 2.5 Concept Generation
 **2.5.1 Concept 1**
 
-![](https://mail.google.com/mail/u/0?ui=2&ik=474cea05c5&attid=0.1&permmsgid=msg-f:1657355484677667746&th=17001c0842c1fba2&view=att&disp=safe&realattid=16ffb3b02e09c62111e1)
+![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/New%20Doc%202020-01-31%2016.19.40_2.jpg)
 
 
 
