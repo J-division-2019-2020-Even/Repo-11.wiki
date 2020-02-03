@@ -32,7 +32,7 @@ Step 1:Prepare a list of design objectives
 
 SI.No|Objectives
 -----|----------
-01|Machine should be automatic. 
+01|Machine should be Semi automatic. 
 02|Machine should be portable. 
 03|Machine should be hygienic. 
 04|Machine should be user-friendly. 
