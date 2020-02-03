@@ -64,6 +64,17 @@ SI.No|Functions
 
 Problem definition version 1.3:-Design a automatic catering_bot machine,which is able to do accurate and hygienic food serving process,it should be portable and user-friendly. Budget to build should not exceed Rs.4000 and it should work for 3 HRS continuously.Machine should sense the bowl when placed and serve in required quantity.
 
+# 2. Conceptual Design and Product Architecture
+
+**Establishing Functions**
+
+|SI.No|Functions|
+|-----|---------|
+|1|Sense the Glass|
+|2|Serve the item in different levels(High,Medium,Low)|
+|3|Have sequence of displaying items|
+|4|Indicate process completion|
+
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Function%20tree%20repo%2011.png) 
 
 # 2.4 Establishing Means-Morphological Chart
