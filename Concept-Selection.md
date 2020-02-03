@@ -7,3 +7,11 @@
 |2.|Hygienic|8|
 |3.|Portability|7|
 |4|User-friendly|6|
+
+**2.6.2 Pugh Chart**
+|Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
+|----------|---------|---------|---------|---------|
+|Semiautomatic|++|0|Datum|0|
+|Hygenic|0|++|Datum|++|
+|Portability|0|+|Datum|0|
+|User-friendly|-|+|Datum|+|
