@@ -26,22 +26,22 @@
 |--------|----------|-----------|-------------|
 |Concept 1|         |           |             |
 ||Semi-Automatic|++|It can be easily controlled by voice| 
-||Hygienic|0|It   |
-||Portability|0|   |
-||User-friendly|-|  |
+||Hygienic|0|Uses pump and juice is passed|
+||Portability|0|It is portable|
+||User-friendly|-|Difficult to use in noisy areas as its sensible to voices|
 |Concept 2|         |           |             |
-||Semi-automatic|0||
-||Hygienic|++|It   |
-||Portability|+|   |
-||User-friendly|+|  |
+||Semi-automatic|0|Uses Digital code input|
+||Hygienic|++|Uses only dispensing knob|
+||Portability|+|Portable as separate units|
+||User-friendly|+||
 |Concept 3|         |            |             |
-||Semi-automatic|Datum||
-||Hygienic|Datum|It   |
-||Portability|Datum|   |
+||Semi-automatic|Datum|Uses Digital code input|
+||Hygienic|Datum|   |
+||Portability|Datum|Has many connections|
 ||User-friendly|Datum|  |
 |Concept 4|            |         |              |
-||Semi-automatic|0||
-||Hygienic|++|It   |
+||Semi-automatic|0|Uses single code input|
+||Hygienic|++|It uses only dispensing knob|
 ||Portability|0|   |
 ||User-friendly|+|  |
 
