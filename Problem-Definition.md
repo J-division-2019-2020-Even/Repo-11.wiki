@@ -10,7 +10,7 @@ Question|Answer|Objective/constraints/function
 --------------|-----------|------------------------------
 1.What should be the cost of machine?|4000|constraints
 2.What should be the size of machine?|2.5ft X 2.5ft X 2.5ft |constraints
-3.Should it be manually operated or automatic?|automatic|objective
+3.Should it be manually operated or automatic?|Semi automatic|objective
 4.How much quantity is to be served?|It should serve the quantity in three levels|Function
 5.Machine should be fixed or portable?|Portable|Objective
 6.Should the machine be user friendly?|Yes|Objective
