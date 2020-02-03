@@ -15,7 +15,7 @@ Question|Answer|Objective/constraints/function
 5.Machine should be fixed or portable?|Portable|Objective
 6.Should the machine be user friendly?|Yes|Objective
 7.How long should it work?|3 hours|constraints
-8.Should it have storage capacity?|Yes|Function
+8.Should it have storage capacity?|Yes|Objective
 9.Should it sense the object?|Yes,it should sense the bowl|Function
 10.What other features are expected?|It should have sequence of displaying items|Function
 
