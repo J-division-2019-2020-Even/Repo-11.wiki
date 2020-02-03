@@ -22,4 +22,5 @@
 
 **2.6.3 Justification**
 |Concepts|Objectives|Score Given|Justification|
+|--------|----------|-----------|-------------|
 |Concept 1||||
