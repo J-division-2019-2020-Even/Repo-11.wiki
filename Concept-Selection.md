@@ -25,3 +25,8 @@
 |Concepts|Objectives|Score Given|Justification|
 |--------|----------|-----------|-------------|
 |Concept 1||||
+||Semi-Automatic|++|It can serve 
+
+**2.6.4 Selected Design**
+
+
