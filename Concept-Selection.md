@@ -29,8 +29,13 @@
 ||Hygienic|0|It   |
 ||Portability|0|   |
 ||User-friendly|-|  |
-
-**2.6.4 Selected Design**
+|Concept 2||||
+||Semi-automatic|0||
+||Hygienic|++|It   |
+||Portability|+|   |
+||User-friendly|+|  |
+|Concept 2||||
+|**2.6.4 Selected Design**
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/New%20Doc%202020-01-31%2016.19.40_2.jpg)
 
 
