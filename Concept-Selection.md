@@ -39,7 +39,7 @@
 ||Hygienic|Datum|It   |
 ||Portability|Datum|   |
 ||User-friendly|Datum|  |
-|Concept 4|            |||
+|Concept 4|            |         |              |
 ||Semi-automatic|0||
 ||Hygienic|++|It   |
 ||Portability|0|   |
