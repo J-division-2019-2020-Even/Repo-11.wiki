@@ -59,6 +59,7 @@ SL.NO|components and parts used|Mechanism/working Principle Identified|links
 
 ![](https://media5.picsearch.com/is?45rO6J7lx7TDRzM1W6m2uq2gzDADnvBk2HVpTpIzL6I&height=341)
 
+![](javascript:playVideo(1,'nZtfW2e2Cp0'))
 
 7. Calculate cost estimation for the existing solution?
 
