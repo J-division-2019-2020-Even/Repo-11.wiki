@@ -57,9 +57,11 @@ step 1:-prepare a list of design functions
 
 SI.No|Functions
 -----|----------
-01|It should sense the bowl.
-02|It should serve the item in different levels(High,Medium,Low).
-03|It should have sequence of displaying items.
+01|It should have sequence of displaying items.
+02|It should sense the glass.
+03|glass holder should slide on slider.
+04|It should dispense the item in different levels(High,Medium,Low).
+
 
 
 Problem definition version 1.3:-Design a automatic catering_bot machine,which is able to do accurate and hygienic food serving process,it should be portable and user-friendly. Budget to build should not exceed Rs.4000 and it should work for 3 HRS continuously.Machine should sense the bowl when placed and serve in required quantity.
