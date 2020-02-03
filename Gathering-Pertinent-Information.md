@@ -61,6 +61,7 @@ SL.NO|components and parts used|Mechanism/working Principle Identified|links
 
 ![](javascript:playVideo(1,'nZtfW2e2Cp0'))
 ![](https://i.ytimg.com/vi/nZtfW2e2Cp0/mqdefault.jpg)
+
 7. Calculate cost estimation for the existing solution?
 
  :- appoximately Rs 4000
