@@ -72,7 +72,7 @@ SI.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 -----|---------|------|------|------|-----|
 01|Storage|Fibre Bottles|Steel Containers|Fibre Containers|Glass containers
 02|Accept Input|Digital Code|Voice Recorder|
-03|Sense|Ultrasonic sensor|Infrared Sensor|Proximity Sensor|
+03|Sense|Ultrasonic sensor![](https://media5.picsearch.com/is?ZprDMHvcl7c6nPnyXw-9UJMFxqNq3vBw-wimOUl2XZY&height=244)|Infrared Sensor![](https://media1.picsearch.com/is?48_giS8W5Lcb08-MyAaN0uGVCHX9AT3juzIoiRv1A88&height=337)|Proximity Sensor![](https://media1.picsearch.com/is?D0Aqhc4cZS6N-99wy9o5DJE9jk1GHqdtz6RacMA-7Fo&height=270)|
 04|Dispenser|Water pump|Trigger valve|Plumbed dispenser|Solenoid Valve
 
 
