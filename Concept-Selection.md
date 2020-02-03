@@ -33,17 +33,17 @@
 ||Semi-automatic|0|Uses Digital code input|
 ||Hygienic|++|Uses only dispensing knob|
 ||Portability|+|Portable as separate units|
-||User-friendly|+||
+||User-friendly|+|Requires Single Command|
 |Concept 3|         |            |             |
 ||Semi-automatic|Datum|Uses Digital code input|
-||Hygienic|Datum|   |
+||Hygienic|Datum|Use pump and juice pass through it   |
 ||Portability|Datum|Has many connections|
-||User-friendly|Datum|  |
+||User-friendly|Datum|Requires Command  |
 |Concept 4|            |         |              |
 ||Semi-automatic|0|Uses single code input|
 ||Hygienic|++|It uses only dispensing knob|
-||Portability|0|   |
-||User-friendly|+|  |
+||Portability|0|Contains more connection   |
+||User-friendly|+|Requires Single Command  |
 
 |**2.6.4 Selected Design**
 
