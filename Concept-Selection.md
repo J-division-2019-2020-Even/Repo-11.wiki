@@ -16,5 +16,6 @@
 |Hygenic|0|++|Datum|++|
 |Portability|0|+|Datum|0|
 |User-friendly|-|+|Datum|+|
-|+Score|16|26|0|20|
+|+Score|24|26|0|20|
 |-Score|0|0|0|0|
+|Total|24|26|0|20|
