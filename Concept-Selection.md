@@ -21,6 +21,7 @@
 |Total|24|26|0|20|
 
 **2.6.3 Justification**
+
 |Concepts|Objectives|Score Given|Justification|
 |--------|----------|-----------|-------------|
 |Concept 1||||
