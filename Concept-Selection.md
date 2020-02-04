@@ -3,10 +3,10 @@
 
 |SL.NO.|Objectives|Weightages|
 |------|----------|----------|
-|1.|Semi-Automatic|9|
+|1.|Semi-Automatic|10|
 |2.|Hygienic|8|
-|3.|Portability|7|
-|4|User-friendly|6|
+|3.|Portability|6|
+|4|User-friendly|4|
 
 **2.6.2 Pugh Chart**
 
@@ -16,9 +16,9 @@
 |Hygenic|0|++|Datum|++|
 |Portability|0|+|Datum|0|
 |User-friendly|-|+|Datum|+|
-|+Score|24|26|0|20|
+|+Score|16|26|0|20|
 |-Score|0|0|0|0|
-|Total|24|26|0|20|
+|Total|16|26|0|20|
 
 **2.6.3 Justification**
 
