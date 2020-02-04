@@ -59,8 +59,7 @@ SL.NO|components and parts used|Mechanism/working Principle Identified|links|
 
 6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 
-![](javascript:playVideo(2,'nZtfW2e2Cp0'))
-![](https://int.search.myway.com/search/video.jhtml?enc=0&n=78584c3c&p2=%5ECRB%5Exdm171%5ETTAB03%5Ein&pg=video&pn=1&ptb=8CC6579B-657F-4098-93EE-A4AC7CF61874&qs=&searchfor=automatic+cocktail+dispenser+&si=subid3&ss=sub&st=tab&tpr=sbt&trs=wtt)
+![](https://youtu.be/nZtfW2e2Cp0)
 
 7. Calculate cost estimation for the existing solution?
 
