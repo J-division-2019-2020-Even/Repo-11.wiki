@@ -59,7 +59,7 @@ SL.NO|components and parts used|Mechanism/working Principle Identified|links|
 
 6.What direct solutions are available for the need statements given for you? List all those solutions with images and brief description with proper citation.
 
-https://youtu.be/3imfP2TZbNc
+![](javascript:playVideo(2,'nZtfW2e2Cp0'))
 
 7. Calculate cost estimation for the existing solution?
 
