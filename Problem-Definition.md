@@ -78,7 +78,7 @@ Problem definition version 1.3:-Design a automatic catering_bot machine,which is
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Functions.png) 
 
-![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Clustering.png)
+![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/clustering%20(2).png)
 
 # 2.4 Establishing Means-Morphological Chart
 
