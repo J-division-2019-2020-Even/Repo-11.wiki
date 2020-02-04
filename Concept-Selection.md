@@ -13,12 +13,12 @@
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|
 |Semiautomatic|+|0|Datum|0|
-|Hygenic|0|+|Datum|+|
+|Hygenic|0|0|Datum|+|
+|User-friendly|-|++|Datum|-|
 |Portability|0|-|Datum|-|
-|User-friendly|+|0|Datum|-|
-|+Score|14|08|0|08|
-|-Score|0|-6|0|-10|
-|Total|14|2|0|-2|
+|+Score|10|12|0|8|
+|-Score|6|4|0|10|
+|Total|4|8|0|-2|
 
 **2.6.3 Justification**
 
