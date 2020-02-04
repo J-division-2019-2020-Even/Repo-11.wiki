@@ -84,7 +84,7 @@ Problem definition version 1.3:-Design a automatic catering_bot machine,which is
 
 SI.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 -----|---------|------|------|------|-----|
-01|Storage|Fibre Bottles|Steel Containers|Fibre Containers|Glass containers
+01|Storage|Fibre Bottles|Steel Containers|Fibre Containers|Glass containers![](https://m.media-amazon.com/images/I/51VchHmnVjL._AC_UL320_ML3_.jpg)
 02|Accept Input|Digital Code|Voice Recorder|
 03|Sense|Ultrasonic sensor![](https://media5.picsearch.com/is?ZprDMHvcl7c6nPnyXw-9UJMFxqNq3vBw-wimOUl2XZY&height=244)|Infrared Sensor![](https://media1.picsearch.com/is?48_giS8W5Lcb08-MyAaN0uGVCHX9AT3juzIoiRv1A88&height=337)|Proximity Sensor![](https://media1.picsearch.com/is?D0Aqhc4cZS6N-99wy9o5DJE9jk1GHqdtz6RacMA-7Fo&height=270)|
 04|Dispenser|Water pump![](https://media1.picsearch.com/is?Ocw7c974-1YR0U-AcOhsKYtMx4YAWP1IUi5lExMPH74&height=341)|Trigger valve![](https://media4.picsearch.com/is?yy7ceLdPkYQKN3vOg2J0-pcv4TQDz7lfPZbipWfCPFo&height=152)|Plumbed dispenser![](https://media1.picsearch.com/is?fM6_LsG4uOEiu69TuYXldWCseV_cx-OQBRA5HCe-RV4&height=255)|Solenoid Valve![](https://media4.picsearch.com/is?76pZTFc4oYOxt1FFSl20VM3GXbUJNowmjXCQ67v429M&height=240)
