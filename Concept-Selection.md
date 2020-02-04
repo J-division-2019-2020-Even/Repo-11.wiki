@@ -25,15 +25,15 @@
 |Concepts|Objectives|Score Given|Justification|
 |--------|----------|-----------|-------------|
 |Concept 1|         |           |             |
-||Semi-Automatic|++|It can be easily controlled by voice| 
+||Semi-Automatic|+|It can be easily controlled by voice| 
 ||Hygienic|0|Uses pump and juice is passed through it|
 ||Portability|0|It is portable|
-||User-friendly|-|Difficult to use in noisy areas as its sensible to voices|
+||User-friendly|+|Difficult to use in noisy areas as its sensible to voices|
 |Concept 2|         |           |             |
 ||Semi-automatic|0|Uses Digital code input|
-||Hygienic|0||Uses pump and juice is passed using it|
-||Portability|+|Portable as separate units|
-||User-friendly|+|Requires Single Command|
+||Hygienic|+|Uses pump and juice is passed using it|
+||Portability|-|Portable as separate units|
+||User-friendly|0|Requires Single Command|
 |Concept 3|         |            |             |
 ||Semi-automatic|Datum|Uses Digital code input|
 ||Hygienic|Datum|Use pump and pass juice through it   |
@@ -42,8 +42,8 @@
 |Concept 4|            |         |              |
 ||Semi-automatic|0|Uses single code input|
 ||Hygienic|+|It uses only dispensing knob|
-||Portability|0|Contains more connection   |
-||User-friendly|+|Requires Single Command  |
+||Portability|-|Contains more connection   |
+||User-friendly|-|Requires Single Command  |
 
 |**2.6.4 Selected Design**
 
