@@ -12,13 +12,13 @@
 
 |Objectives|Concept 1|Concept 2|Concept 3|Concept 4|
 |----------|---------|---------|---------|---------|
-|Semiautomatic|++|0|Datum|0|
-|Hygenic|0|++|Datum|++|
-|Portability|0|+|Datum|0|
-|User-friendly|-|+|Datum|+|
-|+Score|16|26|0|20|
-|-Score|0|0|0|0|
-|Total|16|26|0|20|
+|Semiautomatic|+|0|Datum|0|
+|Hygenic|0|+|Datum|+|
+|Portability|0|-|Datum|-|
+|User-friendly|+|0|Datum|-|
+|+Score|14|08|0|08|
+|-Score|0|-6|0|-10|
+|Total|14|2|0|-2|
 
 **2.6.3 Justification**
 
@@ -31,7 +31,7 @@
 ||User-friendly|+|Difficult to use in noisy areas as its sensible to voices|
 |Concept 2|         |           |             |
 ||Semi-automatic|0|Uses Digital code input|
-||Hygienic|+|Uses pump and juice is passed using it|
+||Hygienic|+|It uses trigger valve|
 ||Portability|-|Portable as separate units|
 ||User-friendly|0|Requires Single Command|
 |Concept 3|         |            |             |
