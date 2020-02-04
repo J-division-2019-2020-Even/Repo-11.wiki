@@ -2,16 +2,21 @@
 
 
 1.What kind of information sources are to be searched?
+
 -Search through internet, YouTube videos, local shops and online sites and collect information about 
 existing products.
+
 2.What are the existing solutions to the problem?
+
 -Surfing internet and seeking knowledge and making use of engineering syllabus.
+
 3.Have you gone through any DIY projects?
+
 -Refer to below portals/websites or any other such portals. Find at least 15 webpages related to your project.
 
-	instructables.com
+instructables.com
 
-	mechatronics.com 
+mechatronics.com 
 
 	engineersgarage.com
 
