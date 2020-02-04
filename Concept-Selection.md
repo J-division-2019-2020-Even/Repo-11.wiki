@@ -31,7 +31,7 @@
 ||User-friendly|+|Difficult to use in noisy areas as its sensible to voices|
 |Concept 2|         |           |             |
 ||Semi-automatic|0|Uses Digital code input|
-||Hygienic|+|Uses pump and juice is passed using it|
+||Hygienic|0|Uses pump and juice is passed using it|
 ||Portability|-|Portable as separate units|
 ||User-friendly|0|Requires Single Command|
 |Concept 3|         |            |             |
