@@ -39,7 +39,6 @@
 ||Hygienic|Datum|Use pump and pass juice through it   |
 ||User-friendly|Datum|It requires digital command|
 ||Portability|Datum|It is portable|
-
 |Concept 4|            |         |              |
 ||Semi-automatic|0|Uses single code input|
 ||Hygienic|+|It uses only dispensing knob|
