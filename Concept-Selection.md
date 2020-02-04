@@ -28,7 +28,7 @@
 ||Semi-Automatic|+|It can be easily controlled by voice| 
 ||Hygienic|0|Uses pump and juice is passed through it|
 ||Portability|0|It is portable|
-||User-friendly|+|Difficult to use in noisy areas as its sensible to voices|
+||User-friendly|+|Easy to give input and control|
 |Concept 2|         |           |             |
 ||Semi-automatic|0|Uses Digital code input|
 ||Hygienic|+|It uses trigger valve|
