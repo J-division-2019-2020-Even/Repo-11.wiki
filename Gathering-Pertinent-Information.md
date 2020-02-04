@@ -18,18 +18,20 @@ existing products.
 
 mechatronics.com 
 
-	engineersgarage.com
+engineersgarage.com
 
-	forums.adafruit.com 
+forums.adafruit.com 
 
-	forum.arduino.cc
+forum.arduino.cc
 
-	YouTube
+YouTube
 	
-4.	What all components & sub-components do you feel are needed for your project?
- List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
+4.What all components & sub-components do you feel are needed for your project?
+
+List out each component with details you have found out (details can include working principle, constructions, interaction aspects).
 
 **materials required**
+
   1. Solenoid Valve
   2. Arduino Uno (any version)
   3. HCSR04 – Ultrasonic Sensor
