@@ -31,7 +31,7 @@
 ||Portability|0|It is portable|
 |Concept 2|         |           |             |
 ||Semi-automatic|0|Uses Digital code input|
-||Hygienic|0|It uses trigger valve|
+||Hygienic|0|Dispense through water pump|
 ||User-friendly|++|Requires Single Command|
 ||Portability|-|Portable as separate units|
 |Concept 3|         |            |             |
