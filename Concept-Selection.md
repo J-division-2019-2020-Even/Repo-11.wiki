@@ -43,7 +43,7 @@
 ||Semi-automatic|0|Uses single code input|
 ||Hygienic|+|It uses only dispensing knob|
 ||Portability|-|Contains more connection   |
-||User-friendly|-|Requires Single Command  |
+||User-friendly|-|Takes more time|
 
 |**2.6.4 Selected Design**
 
