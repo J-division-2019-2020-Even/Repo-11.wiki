@@ -85,7 +85,7 @@ Problem definition version 1.3:-Design a automatic catering_bot machine,which is
 SI.No|Functions|Mean 1|Mean 2|Mean 3|Mean 4
 -----|---------|------|------|------|-----|
 01|Storage|Fibre Bottles![](https://media1.picsearch.com/is?Yg7bDKKx4QqCiN3AmOoGoF7gBquqv2sSYWexYuHktFE&height=240)|Steel Containers|Fibre Containers![](https://media4.picsearch.com/is?X7QVgY3amvpiUftsvE-Dd7POs0CqdD_rEK4kok7Ji7s&height=341)|Glass containers![](https://m.media-amazon.com/images/I/51VchHmnVjL._AC_UL320_ML3_.jpg)
-02|Accept Input|Digital Code|Voice Recorder![](https://media3.picsearch.com/is?z6UrHnaU53gg4c_tSuqFxGcH6arrVf7zpGzlJtiLeUk&height=341)|
+02|Accept Input|Digital Code![](https://media4.picsearch.com/is?S-oOR0YYNYEVdsNSy4Bk-nzpm9_jyzas6Qc0K30eXW4&height=218)|Voice Recorder![](https://media3.picsearch.com/is?z6UrHnaU53gg4c_tSuqFxGcH6arrVf7zpGzlJtiLeUk&height=341)|
 03|Sense|Ultrasonic sensor![](https://media5.picsearch.com/is?ZprDMHvcl7c6nPnyXw-9UJMFxqNq3vBw-wimOUl2XZY&height=244)|Infrared Sensor![](https://media1.picsearch.com/is?48_giS8W5Lcb08-MyAaN0uGVCHX9AT3juzIoiRv1A88&height=337)|Proximity Sensor![](https://media1.picsearch.com/is?D0Aqhc4cZS6N-99wy9o5DJE9jk1GHqdtz6RacMA-7Fo&height=270)|
 04|Dispenser|Water pump![](https://media1.picsearch.com/is?Ocw7c974-1YR0U-AcOhsKYtMx4YAWP1IUi5lExMPH74&height=341)|Trigger valve![](https://media4.picsearch.com/is?yy7ceLdPkYQKN3vOg2J0-pcv4TQDz7lfPZbipWfCPFo&height=152)|Plumbed dispenser![](https://media1.picsearch.com/is?fM6_LsG4uOEiu69TuYXldWCseV_cx-OQBRA5HCe-RV4&height=255)|Solenoid Valve![](https://media4.picsearch.com/is?76pZTFc4oYOxt1FFSl20VM3GXbUJNowmjXCQ67v429M&height=240)
 
