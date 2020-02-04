@@ -37,7 +37,7 @@
 |Concept 3|         |            |             |
 ||Semi-automatic|Datum|Uses Digital code input|
 ||Hygienic|Datum|Use pump and pass juice through it   |
-||Portability|Datum|Has many connections|
+||Portability|Datum|It is portable|
 ||User-friendly|Datum|Requires Command  |
 |Concept 4|            |         |              |
 ||Semi-automatic|0|Uses single code input|
