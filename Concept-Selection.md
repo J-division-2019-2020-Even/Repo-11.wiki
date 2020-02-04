@@ -27,13 +27,13 @@
 |Concept 1|         |           |             |
 ||Semi-Automatic|+|It can be easily controlled by voice| 
 ||Hygienic|0|Uses pump and juice is passed through it|
+||User-friendly|+|Difficult to use in noisy areas|
 ||Portability|0|It is portable|
-||User-friendly|+|Easy to give input and control|
 |Concept 2|         |           |             |
 ||Semi-automatic|0|Uses Digital code input|
 ||Hygienic|+|It uses trigger valve|
-||Portability|-|Portable as separate units|
 ||User-friendly|0|Requires Single Command|
+||Portability|-|Portable as separate units|
 |Concept 3|         |            |             |
 ||Semi-automatic|Datum|Uses Digital code input|
 ||Hygienic|Datum|Use pump and pass juice through it   |
