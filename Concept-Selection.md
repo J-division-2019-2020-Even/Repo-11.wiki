@@ -37,16 +37,18 @@
 |Concept 3|         |            |             |
 ||Semi-automatic|Datum|Uses Digital code input|
 ||Hygienic|Datum|Use pump and pass juice through it   |
+||User-friendly|Datum|It requires digital command|
 ||Portability|Datum|It is portable|
-||User-friendly|Datum|Requires Command  |
+
 |Concept 4|            |         |              |
 ||Semi-automatic|0|Uses single code input|
 ||Hygienic|+|It uses only dispensing knob|
-||Portability|-|Contains more connection   |
 ||User-friendly|-|Takes more time|
+||Portability|-|Contains more connection   |
 
-|**2.6.4 Selected Design**
+**2.6.4 Selected Design**
 
-![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/New%20Doc%202020-01-31%2016.19.40.jpg)
+
+
 
 
