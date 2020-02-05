@@ -52,7 +52,7 @@ SL.NO|components and parts used|Mechanism/working Principle Identified|links|
 01|Solenoid Valve|solenoid valve is an electromechanical controlled valve. The valve features a solenoid, which is an electric coil with a movable ferromagnetic core in its centre.|https://www.ato.com/working-principle-of-solenoid-valve|
 02|HCSR04 – Ultrasonic Sensor|Ultrasonic sensors emit short, high-frequency sound pulses at regular intervals.  If they strike an object, then they are reflected back as echo signals to the sensor, which itself computes the distance to the target based on the time-span between emitting the signal and receiving the echo.|https://www.microsonic.de/en/support/ultrasonic-technology/principle.htm|
 03|IRF540 MOSFET|The body of the MOSFET is frequently connected to the source terminal so making it a three terminal device like field effect transistor. The MOSFET is very far the most common transistor and can be used in both analog and digital circuits.|https://www.elprocus.com/mosfet-as-a-switch-circuit-diagram-free-circuits|
-04|1k and 10k Resistor|opposes the flow of current |
+04|1k and 10k Resistor|opposes the flow of current|
 05|Breadboard|designed to work with through-holes electrical components|
 06|Connecting Wires|connects the different components|
 07|Arduino|Converts an logical input into a physical output|
