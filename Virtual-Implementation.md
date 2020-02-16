@@ -15,3 +15,5 @@
 
 # Flow Chart/Simulink Model
 
+![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Flow%20Chart%201.docx)
+
