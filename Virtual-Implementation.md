@@ -9,3 +9,7 @@
 |05|IR sensor|-|CM393(3.6~5 V DC)|1|-|
 |06|Basement|Foam Material|(50X25X2)cm|1|Cutting|
 |07|Drawer Channel|Iron|-|2|-|
+
+# Electronic Circuit Diagram
+
+![](blob:https://web.whatsapp.com/03ee3ddb-555b-4a71-9427-a8669a7a9074)
