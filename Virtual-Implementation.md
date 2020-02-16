@@ -12,4 +12,6 @@
 
 # Electronic Circuit Diagram
 
-![](blob:https://web.whatsapp.com/03ee3ddb-555b-4a71-9427-a8669a7a9074)
+
+# Flow Chart/Simulink Model
+
