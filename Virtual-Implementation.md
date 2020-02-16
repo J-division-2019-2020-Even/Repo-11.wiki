@@ -4,4 +4,5 @@
 |-----|---------|-------------------------------------------|------------------------|------------------|-----------------------------|
 
 
-![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Repo%2011%20Flow%20chart%201.docx)
+
+https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Repo%2011%20Flow%20chart%201.docx
