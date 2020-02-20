@@ -10,16 +10,17 @@
 |06|Basement|Foam Material|(50X25X2)cm|1|Cutting|
 |07|Drawer Channel|Iron|-|2|-|
 
-# Electronic Circuit Diagram
+**Subsystem 1**
 
-![](blob:https://web.whatsapp.com/02872ab0-50e8-4371-a905-87a0f8ebc44b)
+![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Subsystem%201.png)
 
-
-# Flow Chart/Simulink Model
+**Subsystem 2**
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Screenshot%20(9).png)
 
+**Subsystem 3**
+
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Subsystem%203.png)
 
-![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Subsystem%201.png)
+
 
