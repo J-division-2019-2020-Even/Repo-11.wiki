@@ -12,7 +12,7 @@
 
 **Subsystem 1**
 
-![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/subsystem1.ipt)
+![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/subsystem%201.png)
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Screenshot%20(15).png)
 
