@@ -10,7 +10,7 @@
 |06|Basement|Foam Material|(50X25X2)cm|1|Cutting|
 |07|Drawer Channel|Iron|-|2|-|
 
-**Subsystem 1**
+# Subsystem 1
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Screenshot%20(9).png)
 
@@ -18,7 +18,7 @@
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Subsystem%201.png)
 
-**Subsystem 2**
+# Subsystem 2
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Subsystem%202.png)
 
@@ -26,7 +26,7 @@
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Screenshot%20(9).png)
 
-**Subsystem 3**
+# Subsystem 3
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Screenshot%20(21).png)
 
@@ -34,7 +34,7 @@
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Subsystem%20flow%20chart.png)
 
-**Subsystem 4**
+# Subsystem 4
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Screenshot%20(7).png)
 
