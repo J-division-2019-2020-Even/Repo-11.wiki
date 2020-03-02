@@ -14,9 +14,9 @@
 
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Screenshot%20(9).png)
 
-
-
 ![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Subsystem%201.png)
+
+![](https://github.com/J-division-2019-2020-Even/Repo-11/blob/master/Subsystem%201%20chart.png)
 
 # Subsystem 2
 
