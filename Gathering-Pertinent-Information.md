@@ -1,4 +1,4 @@
-# Gathering Pertinent Information 
+# 1.Gathering Pertinent Information 
 
 
 1.What kind of information sources are to be searched?
