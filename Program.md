@@ -90,9 +90,9 @@ void loop() {
       
      {
 
-     servo1.write(pos);
+       servo1.write(pos);
               
-     delay(100);
+       delay(100);
                       
         }
        
