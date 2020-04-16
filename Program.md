@@ -201,7 +201,8 @@ for (pos = 0; pos <= 90; pos += 1)  // goes from 0 degrees to 90 degrees and op
 
     {
 
-      Serial.println("2.5 seconds to reach under juice B dispenser\n ");
+      
+     Serial.println("2.5 seconds to reach under juice B dispenser\n ");
 
       digitalWrite(13,HIGH);
 
@@ -215,23 +216,35 @@ for (pos = 0; pos <= 90; pos += 1)  // goes from 0 degrees to 90 degrees and op
 
       Serial.println("juice B dispenser is opening and juice B is dispensing till full glass\n ");
      
-       for (pos = 0; pos <= 90; pos += 1)  // goes from 0 degrees to 90 degrees and open the dispenser of juice B
+       
+
+
+     for (pos = 0; pos <= 90; pos += 1)  // goes from 0 degrees to 90 degrees and open the dispenser of juice B
 
        {
 
-        servo2.write(pos); 
+        
+
+       servo2.write(pos); 
              
-        delay(100); 
+        
+
+       delay(100); 
                      
         }
        
-       delay(6000);
        
-       for (pos = 90; pos >= 0; pos -= 1) // goes from 90 degrees to 0 degrees and closes the dispenser of juice B
+       delay(6000);
+       
+       
+       for (pos = 90; pos >= 0; pos -= 1) // goes from 90 degrees to 0 degrees and closes the dispenser of juice B
 
-       { servo2.write(pos); 
+       
+      { 
+       servo2.write(pos); 
              
-         delay(100); 
+        
+       delay(100); 
                      
         }
        
@@ -254,27 +267,44 @@ for (pos = 0; pos <= 90; pos += 1)  // goes from 0 degrees to 90 degrees and op
 
     {
 
-      Serial.println("2.5 seconds to reach under juice B dispenser\n ");
+      
 
-      digitalWrite(13,HIGH);
+     Serial.println("2.5 seconds to reach under juice B dispenser\n ");
 
-      digitalWrite(12,LOW);
+      
 
-      delay(2500);
+     digitalWrite(13,HIGH);
 
-      digitalWrite(13,HIGH);
+      
 
-      digitalWrite(12,HIGH);
+     digitalWrite(12,LOW);
 
-      Serial.println("juice B dispenser is opening and juice B is dispensing till half glass\n ");
      
-       for (pos = 0; pos <= 90; pos += 1)  // goes from 0 degrees to 90 degrees and open the dispenser of juice B
+
+      delay(2500);
+
+      
+     digitalWrite(13,HIGH);
+
+      
+      digitalWrite(12,HIGH);
+
+      
+
+       Serial.println("juice B dispenser is opening and juice B is dispensing till half glass\n ");
+     
+       
+
+       for (pos = 0; pos <= 90; pos += 1)  // goes from 0 degrees to 90 degrees and open the dispenser of juice B
 
        {
 
-        servo2.write(pos); 
+       
+     servo2.write(pos); 
              
-        delay(100); 
+        
+
+     delay(100); 
                      
         }
        
