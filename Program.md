@@ -468,11 +468,13 @@ for (pos = 0; pos <= 90; pos += 1)  // goes from 0 degrees to 90 degrees and op
 
        {
         
-       servo1.write(pos); 
+       
+servo1.write(pos); 
              
-        delay(100);
+        
+     delay(100);
                       
-        }
+          }
        
        delay(1500);
        
