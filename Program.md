@@ -1,9 +1,15 @@
 #include <Servo.h>
+
 Servo servo1;
+
 Servo servo2;
+
 int buzzer=14;
+
 int pos = 0;
+
 void setup() {
+
   pinMode(1,INPUT);
   pinMode(2,INPUT);
   pinMode(3,INPUT);
