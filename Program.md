@@ -110,11 +110,16 @@ for (pos = 90; pos >= 0; pos -= 1)// goes from 90 degrees to 0 degrees and close
        { 
      servo1.write(pos);
               
-         delay(100);
+         
+
+
+delay(100);
                       
         }
        
-      Serial.println("5 seconds to reach at collecting section \n ");
+     
+
+ Serial.println("5 seconds to reach at collecting section \n ");
 
       digitalWrite(13,LOW);
 
