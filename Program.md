@@ -86,8 +86,7 @@ void loop() {
 
       Serial.println("juice A dispenser is opening and juice A is dispensing till full glass\n ");
 
-     
-       for (pos = 0; pos <= 90; pos += 1)  // goes from 0 degrees to 90 degrees and open the dispenser of juice A
+     for (pos = 0; pos <= 90; pos += 1)  // goes from 0 degrees to 90 degrees and open the dispenser of juice A
 
        {
 
@@ -101,7 +100,8 @@ void loop() {
        
        for (pos = 90; pos >= 0; pos -= 1) // goes from 90 degrees to 0 degrees and closes the dispenser of juice A
 
-       { servo1.write(pos);
+       { 
+     servo1.write(pos);
               
          delay(100);
                       
